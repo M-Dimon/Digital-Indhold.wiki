@@ -1,1 +1,1 @@
-Welcome to the Digital-Indhold wiki!
+[Logbog](https://github.com/M-Dimon/Digital-Indhold/wiki/Logbog)
