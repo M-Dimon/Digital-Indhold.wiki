@@ -1,1 +1,1 @@
-g
+[Logbog 5.Okt](https://github.com/M-Dimon/Digital-Indhold/wiki/Logbog-5.okt)
